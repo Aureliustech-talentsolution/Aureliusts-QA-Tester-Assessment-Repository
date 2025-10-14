@@ -64,7 +64,176 @@ db.serialize(() => {
     FOREIGN KEY (task_id) REFERENCES tasks (id),
     FOREIGN KEY (user_id) REFERENCES users (id)
   )`);
+
+  // Pre-populate demo data for faster assessment setup
+  initializeDemoData();
 });
+
+async function initializeDemoData() {
+  // Check if demo user already exists
+  db.get('SELECT id FROM users WHERE email = ?', ['demo@example.com'], async (err, row) => {
+    if (err) {
+      console.error('Error checking demo user:', err);
+      return;
+    }
+
+    if (!row) {
+      // Create demo user
+      const hashedPassword = await bcrypt.hash('demo123', 10);
+      db.run('INSERT INTO users (username, email, password) VALUES (?, ?, ?)',
+        ['demo', 'demo@example.com', hashedPassword],
+        function(err) {
+          if (err) {
+            console.error('Error creating demo user:', err);
+            return;
+          }
+
+          const userId = this.lastID;
+          console.log('Demo user created with ID:', userId);
+
+          // Create demo tasks for testing scenarios
+          createDemoTasks(userId);
+        }
+      );
+    } else {
+      console.log('Demo user already exists');
+      // Check if demo tasks exist
+      db.get('SELECT COUNT(*) as count FROM tasks WHERE user_id = ?', [row.id], (err, taskCount) => {
+        if (err) {
+          console.error('Error checking demo tasks:', err);
+          return;
+        }
+
+        if (taskCount.count === 0) {
+          createDemoTasks(row.id);
+        } else {
+          console.log('Demo tasks already exist');
+        }
+      });
+    }
+  });
+}
+
+function createDemoTasks(userId) {
+  const demoTasks = [
+    // Tasks for Authentication Testing
+    {
+      title: "Welcome to Task Manager",
+      description: "This is your first task! Complete the guided assessment scenarios to discover intentional bugs.",
+      priority: "high",
+      status: "pending",
+      due_date: new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toISOString(), // 1 week from now
+      category: "Getting Started"
+    },
+
+    // Tasks for Task Management Testing
+    {
+      title: "Meeting @3pm",
+      description: "Team standup meeting to discuss project progress and blockers",
+      priority: "high",
+      status: "pending",
+      due_date: new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString(), // Tomorrow
+      category: "Meetings"
+    },
+    {
+      title: "Bug #123 - Fix login validation",
+      description: "Users report that login validation is not working properly with special characters in passwords",
+      priority: "critical",
+      status: "in_progress",
+      due_date: new Date(Date.now() + 3 * 24 * 60 * 60 * 1000).toISOString(), // 3 days
+      category: "Development"
+    },
+    {
+      title: "50% Complete - Database Migration",
+      description: "Migrate user data from old system to new database schema. Currently halfway done.",
+      priority: "medium",
+      status: "in_progress",
+      due_date: new Date(Date.now() + 5 * 24 * 60 * 60 * 1000).toISOString(), // 5 days
+      category: "Infrastructure"
+    },
+
+    // Tasks for Search & Filter Testing
+    {
+      title: "Urgent: Server Down",
+      description: "Production server is experiencing downtime. Need immediate investigation.",
+      priority: "critical",
+      status: "pending",
+      due_date: new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString(), // Yesterday (overdue)
+      category: "Infrastructure"
+    },
+    {
+      title: "Code Review for PR #456",
+      description: "Review pull request for new authentication features",
+      priority: "medium",
+      status: "pending",
+      due_date: new Date(Date.now() + 2 * 24 * 60 * 60 * 1000).toISOString(), // 2 days
+      category: "Development"
+    },
+
+    // Tasks for Bulk Operations Testing
+    {
+      title: "Update Documentation",
+      description: "Update API documentation with latest endpoints",
+      priority: "low",
+      status: "completed",
+      due_date: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000).toISOString(), // 3 days ago
+      category: "Documentation",
+      completed_at: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString()
+    },
+    {
+      title: "Prepare Monthly Report",
+      description: "Compile project metrics and progress for monthly stakeholder report",
+      priority: "medium",
+      status: "completed",
+      due_date: new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString(), // 1 week ago
+      category: "Reporting",
+      completed_at: new Date(Date.now() - 5 * 24 * 60 * 60 * 1000).toISOString()
+    },
+
+    // Tasks for Mobile & Edge Cases Testing
+    {
+      title: "A".repeat(150), // Very long title for edge case testing
+      description: "This task has an extremely long title to test how the UI handles text overflow and wrapping in various screen sizes. " + "Lorem ipsum dolor sit amet, consectetur adipiscing elit. ".repeat(10),
+      priority: "low",
+      status: "pending",
+      due_date: new Date(Date.now() + 10 * 24 * 60 * 60 * 1000).toISOString(), // 10 days
+      category: "Testing"
+    },
+    {
+      title: "   ", // Title with only spaces (edge case)
+      description: "This task tests validation with whitespace-only title",
+      priority: "low",
+      status: "pending",
+      category: "Testing"
+    }
+  ];
+
+  demoTasks.forEach((task, index) => {
+    db.run(
+      `INSERT INTO tasks (title, description, priority, status, due_date, category, user_id, completed_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+      [
+        task.title,
+        task.description,
+        task.priority,
+        task.status,
+        task.due_date,
+        task.category,
+        userId,
+        task.completed_at || null
+      ],
+      function(err) {
+        if (err) {
+          console.error(`Error creating demo task ${index + 1}:`, err);
+        } else {
+          console.log(`Demo task ${index + 1} created with ID:`, this.lastID);
+        }
+      }
+    );
+  });
+
+  console.log('All demo tasks created successfully!');
+}
 
 // Middleware to verify JWT token
 const authenticateToken = (req, res, next) => {

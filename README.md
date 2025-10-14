@@ -2,29 +2,34 @@
 
 ## Overview
 
-Welcome to the QA Tester Assessment! This repository contains a Task Management web application that has been developed for the purpose of evaluating QA testing skills. The application contains intentional bugs and issues that you will need to identify, test, and report on.
+Welcome to the QA Tester Assessment! This is a **75-minute guided evaluation** featuring a Task Management web application with intentional bugs for you to discover and report.
+
+## Assessment Format: Guided Testing (75 minutes)
+
+This assessment uses a **structured approach** with specific scenarios to ensure comprehensive evaluation within the time limit:
+
+- **Setup & Login**: 10 minutes
+- **Guided Test Scenarios**: 50 minutes (5 scenarios × 10 minutes each)
+- **Documentation**: 15 minutes
 
 ## Assessment Objectives
 
-- Demonstrate functional testing capabilities
-- Show proficiency in test case creation and execution
-- Identify usability issues and bugs
-- Display clear communication in bug reporting
-- Showcase systematic testing approach
+- Demonstrate systematic testing approach
+- Identify functional and usability bugs
+- Show clear communication in bug reporting
+- Execute guided test scenarios effectively
+- Find critical issues within time constraints
 
 ## Application Features
 
 The Task Management App includes:
 
-- **User Authentication**: Registration and login system
+- **User Authentication**: Login system with demo credentials
 - **Task Management**: Create, edit, delete, and organize tasks
-- **Task Properties**: Title, description, priority, due dates, categories, status
-- **Filtering & Search**: Search tasks and filter by various criteria
+- **Task Properties**: Title, description, priority, due dates, status
+- **Search & Filter**: Search tasks and filter by criteria
 - **Bulk Operations**: Select and delete multiple tasks
-- **Drag & Drop**: Reorder tasks by priority
-- **Comments**: Add comments to tasks for collaboration
-- **Dashboard**: Overview with task statistics and recent activity
-- **Responsive Design**: Works on desktop and mobile devices
+- **Responsive Design**: Mobile and desktop compatibility
 
 ## Getting Started
 
@@ -58,42 +63,39 @@ The Task Management App includes:
 
 ### Demo Credentials
 
-For testing purposes, you can use these demo credentials:
+Use these credentials to login (registration testing not required):
 - **Email**: demo@example.com
 - **Password**: demo123
 
-Or create a new account to test the registration flow.
-
 ## Assessment Instructions
 
-### Time Allocation (4-6 hours total)
+### ⏱️ Time Management (75 minutes total)
 
-1. **Phase 1: Exploratory Testing (2 hours)**
-   - Get familiar with the application
-   - Identify obvious bugs and usability issues
-   - Test core user workflows
+**Phase 1: Setup & Initial Login (10 minutes)**
+1. Clone repository and install dependencies (5 minutes)
+2. Start application and login with demo credentials (3 minutes)
+3. Quick navigation overview (2 minutes)
 
-2. **Phase 2: Test Planning (1 hour)**
-   - Create test cases for core functionality
-   - Identify test scenarios and edge cases
-   - Prioritize testing efforts
+**Phase 2: Guided Test Scenarios (50 minutes)**
+Execute the 5 specific test scenarios in `TESTING_SCENARIOS.md`:
+1. **User Authentication Testing** (10 minutes)
+2. **Task Creation & Management** (10 minutes)
+3. **Search & Filter Functionality** (10 minutes)
+4. **Bulk Operations Testing** (10 minutes)
+5. **Mobile Responsiveness & Edge Cases** (10 minutes)
 
-3. **Phase 3: Detailed Testing (2-3 hours)**
-   - Execute planned test cases
-   - Perform boundary and negative testing
-   - Cross-browser/device testing if applicable
-
-4. **Phase 4: Reporting (30 minutes)**
-   - Summarize findings
-   - Provide recommendations
+**Phase 3: Quick Documentation (15 minutes)**
+- Complete the simplified bug report template
+- Provide overall assessment summary
 
 ### Deliverables
 
-Use the provided templates in the `templates/` folder:
+Use the **simplified templates** designed for the 75-minute format:
 
-1. **Bug Reports**: Use `bug-report-template.md`
-2. **Test Cases**: Use `test-case-template.xlsx`
-3. **Assessment Summary**: Complete all sections in `assessment-deliverables.md`
+1. **Bug Reports**: Use `quick-bug-report.md` (streamlined format)
+2. **Assessment Summary**: Complete `75min-assessment-summary.md`
+
+**Note**: Traditional test case documentation is **not required** for this guided assessment format.
 
 ### Areas to Focus On
 
