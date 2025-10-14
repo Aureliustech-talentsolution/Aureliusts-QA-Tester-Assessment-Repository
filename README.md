@@ -142,20 +142,27 @@ The provided template is a **suggested guide** to help you structure your findin
 
 ## Submission & Contact Information
 
-### 📧 **Deliverable Submission**
-Submit your completed assessment to **both contacts**:
+### 📁 **Deliverables Folder**
+Place all your completed assessment materials in the `deliverables/` folder:
+- Your assessment report (any format: .md, .docx, .pdf, etc.)
+- Supporting screenshots or documentation
+- Use your name in filenames: `[YourName]_QA_Assessment_Report.*`
+
+**📋 Detailed submission instructions**: See `deliverables/README.md` for complete guidance.
+
+### 📦 **How to Submit**
+1. **Complete your assessment** and place all files in `deliverables/` folder
+2. **Create ZIP file** of the **entire project folder**
+3. **Name ZIP file**: `[YourName]_QA_Assessment.zip`
+4. **Email ZIP file** to **both contacts** with subject: `QA Assessment Submission - [Your Full Name]`
+
+### 📧 **Contact Information**
+**Submit to BOTH**:
 - **terrence@aureliusts.com**
 - **anika@aureliusts.com**
-
-### 📝 **What to Submit**
-1. Your completed assessment report (any format you prefer)
-2. Any supporting documentation or screenshots
-3. Optional: Create a ZIP file of the entire project if you made code changes
 
 ### ❓ **Questions & Support**
-For any questions during the assessment, contact:
-- **terrence@aureliusts.com**
-- **anika@aureliusts.com**
+For any questions during the assessment, contact the same emails above.
 
 **Subject Line Format**: `QA Assessment - [Your Name] - [Submission/Question]`
 

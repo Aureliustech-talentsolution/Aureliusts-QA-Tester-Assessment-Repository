@@ -162,6 +162,31 @@ This assessment uses **guided scenarios** to ensure comprehensive coverage:
 
 ---
 
+## 📁 Submission Instructions
+
+### **Where to Place Your Deliverables**
+Place all completed assessment materials in the `deliverables/` folder:
+- Your assessment report (any format you prefer)
+- Supporting screenshots or documentation
+- Additional notes or materials
+
+### **File Naming Convention**
+Use your name in all filenames for easy identification:
+- `[YourName]_QA_Assessment_Report.*` (main report)
+- `[YourName]_Screenshots/` (folder for images)
+- `[YourName]_Additional_Notes.*` (optional)
+
+### **Submission Process**
+1. **Complete your testing** following the guided scenarios
+2. **Document findings** in your preferred format and save in `deliverables/` folder
+3. **Create ZIP file** of the **entire project folder** (not just deliverables)
+4. **Name ZIP**: `[YourName]_QA_Assessment.zip`
+5. **Email to BOTH contacts** with proper subject line
+
+**📋 Complete submission details**: See `deliverables/README.md` for step-by-step instructions.
+
+---
+
 ## 📞 Support & Questions
 
 If you encounter technical setup issues or have questions about the assessment process:
