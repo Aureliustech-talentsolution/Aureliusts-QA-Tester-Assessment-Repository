@@ -170,7 +170,7 @@ Execute each scenario systematically and document any bugs found. Each scenario 
 ## **📝 Documentation Guidelines**
 
 ### **For Each Bug Found:**
-Record in your bug report template:
+Record in the assessment report template (`templates/assessment-report.md`):
 1. **Scenario number** where bug was found
 2. **Specific steps** that caused the issue
 3. **Expected vs Actual** behavior
