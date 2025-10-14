@@ -91,18 +91,23 @@ Execute the 5 specific test scenarios in `TESTING_SCENARIOS.md`:
 
 ### Deliverables
 
-Complete the single comprehensive template provided:
+**Assessment Report**: We recommend using the provided `templates/assessment-report.md` template.
 
-**Assessment Report**: Use `templates/assessment-report.md`
-
-This single template includes:
+**Template Features** (if using the provided template):
 - ✅ **Scenario-by-scenario testing notes** for each of the 5 guided scenarios
 - ✅ **Detailed bug reporting sections** for each scenario
-- ✅ **Summary analysis** with time tracking and bug counts
+- ✅ **Summary analysis** with bug counts and completion status
 - ✅ **Critical findings** and overall recommendations
 - ✅ **Self-assessment** and reflection sections
 
-**Note**: This consolidated template replaces all previous documentation requirements for maximum efficiency.
+**📝 Documentation Flexibility**:
+The provided template is a **suggested guide** to help you structure your findings effectively. You're welcome to submit your assessment in any format (Word document, your own template, bullet points, etc.) as long as your submission:
+- ✅ Covers findings from the 5 guided test scenarios
+- ✅ Includes clear bug reports with reproduction steps
+- ✅ Provides overall assessment and recommendations
+- ✅ Is well-organized and easy to read
+
+**What matters most**: Clear communication of your testing approach, findings, and insights - not adherence to a specific format.
 
 ### Areas to Focus On
 

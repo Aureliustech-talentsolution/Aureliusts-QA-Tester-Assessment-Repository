@@ -4,6 +4,8 @@
 
 This document outlines the evaluation criteria for the guided 75-minute QA assessment. The assessment is designed to evaluate QA skills efficiently while maintaining professional standards.
 
+**📝 Documentation Format**: Candidates may submit their findings in any format (provided template, Word document, PDF, their own structure, etc.). Evaluation focuses on content quality, organization, and clarity - not adherence to a specific template format.
+
 ---
 
 ## 📊 Scoring Breakdown (100 points total)
@@ -56,26 +58,32 @@ This document outlines the evaluation criteria for the guided 75-minute QA asses
 
 ### 3. Communication & Reporting (20 points)
 
+**Note**: Evaluation focuses on content quality and clarity, not template compliance. Candidates may use any format (provided template, Word doc, their own structure, etc.) as long as information is well-organized and comprehensive.
+
 **Excellent (18-20 points)**
 - Clear, concise bug reports with actionable details
 - Proper steps to reproduce provided
 - Business impact clearly articulated
 - Professional documentation standards
+- Well-organized presentation regardless of format used
 
 **Good (14-17 points)**
 - Well-written reports with good detail
 - Most bugs have clear reproduction steps
 - Good understanding of user impact
+- Adequate organization and structure
 
 **Satisfactory (11-13 points)**
 - Basic bug reports with essential information
 - Reproduction steps present but may lack detail
 - Clear but not comprehensive communication
+- Functional organization of findings
 
 **Needs Improvement (0-10 points)**
 - Unclear or incomplete bug reports
 - Missing critical details for reproduction
 - Poor communication of findings
+- Disorganized or hard to follow presentation
 
 ### 4. Time Management & Efficiency (15 points)
 

@@ -169,13 +169,18 @@ Execute each scenario systematically and document any bugs found. Each scenario 
 
 ## **📝 Documentation Guidelines**
 
+### **Documentation Format:**
+We provide a comprehensive template (`templates/assessment-report.md`) to help structure your findings, but you're welcome to use any format that works best for you (Word doc, your own template, etc.).
+
 ### **For Each Bug Found:**
-Record in the assessment report template (`templates/assessment-report.md`):
+**Essential Information to Include** (regardless of format):
 1. **Scenario number** where bug was found
 2. **Specific steps** that caused the issue
 3. **Expected vs Actual** behavior
 4. **Severity**: Critical/High/Medium/Low
 5. **Screenshot or description** of the issue
+
+**Format Flexibility**: Use whatever documentation style allows you to clearly communicate your findings. The goal is comprehensive, readable results - not template compliance.
 
 ### **Priority Classification:**
 - **Critical**: System crashes, data loss, security issues
