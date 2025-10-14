@@ -1,0 +1,63 @@
+# Test Case Template (Excel Format)
+
+Since I cannot create an actual Excel file, please create an Excel spreadsheet with the following columns:
+
+## Test Case Spreadsheet Columns:
+
+| Column | Header | Description |
+|--------|--------|-------------|
+| A | Test Case ID | Unique identifier (e.g., TC-001) |
+| B | Test Case Name | Descriptive name of the test |
+| C | Module/Feature | Which part of app being tested |
+| D | Priority | High/Medium/Low |
+| E | Test Type | Functional/UI/Integration/etc. |
+| F | Prerequisites | What needs to be set up first |
+| G | Test Steps | Numbered steps to execute |
+| H | Test Data | Data needed for the test |
+| I | Expected Result | What should happen |
+| J | Actual Result | What actually happened |
+| K | Status | Pass/Fail/Blocked/Not Executed |
+| L | Bug ID | Reference to bug report if failed |
+| M | Comments | Additional notes |
+| N | Tester | Your name |
+| O | Date Executed | When test was run |
+
+## Sample Test Cases to Include:
+
+### Authentication Tests
+- Valid user registration
+- Invalid email format registration
+- Weak password registration
+- Valid login
+- Invalid credentials login
+- Logout functionality
+
+### Task Management Tests
+- Create task with all fields
+- Create task with minimum required fields
+- Edit existing task
+- Delete single task
+- Mark task as complete
+- Bulk delete tasks
+
+### Search and Filter Tests
+- Basic text search
+- Search with special characters
+- Filter by priority
+- Filter by status
+- Filter by category
+- Clear all filters
+
+### Form Validation Tests
+- Empty required fields
+- Maximum length fields
+- Date picker with invalid dates
+- SQL injection attempts (basic)
+
+### UI/Responsive Tests
+- Mobile view layout
+- Long text handling
+- Drag and drop functionality
+- Modal dialogs
+
+Please create this Excel file with at least 25-30 test cases covering the main functionality of the application.
