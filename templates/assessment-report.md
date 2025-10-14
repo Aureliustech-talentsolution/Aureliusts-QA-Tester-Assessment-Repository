@@ -1,14 +1,11 @@
-# QA Assessment Report - 75 Minutes
+# QA Assessment Report
 
 **Candidate Name**: ___________________________
 **Date**: ___________________________
-**Total Time Spent**: ___ minutes (Target: 75 minutes)
 
 ---
 
-## 📋 SCENARIO 1: User Authentication Testing (10 minutes)
-
-**Time Spent**: ___ minutes
+## 📋 SCENARIO 1: User Authentication Testing
 
 ### Test Activities Completed
 - [ ] Valid login with demo credentials
@@ -51,9 +48,7 @@
 
 ---
 
-## 📋 SCENARIO 2: Task Creation & Management (10 minutes)
-
-**Time Spent**: ___ minutes
+## 📋 SCENARIO 2: Task Creation & Management
 
 ### Test Activities Completed
 - [ ] Create new task with all fields
@@ -97,9 +92,7 @@
 
 ---
 
-## 📋 SCENARIO 3: Search & Filter Functionality (10 minutes)
-
-**Time Spent**: ___ minutes
+## 📋 SCENARIO 3: Search & Filter Functionality
 
 ### Test Activities Completed
 - [ ] Basic search functionality
@@ -143,9 +136,7 @@
 
 ---
 
-## 📋 SCENARIO 4: Bulk Operations Testing (10 minutes)
-
-**Time Spent**: ___ minutes
+## 📋 SCENARIO 4: Bulk Operations Testing
 
 ### Test Activities Completed
 - [ ] Select multiple tasks
@@ -189,9 +180,7 @@
 
 ---
 
-## 📋 SCENARIO 5: Mobile Responsiveness & Edge Cases (10 minutes)
-
-**Time Spent**: ___ minutes
+## 📋 SCENARIO 5: Mobile Responsiveness & Edge Cases
 
 ### Test Activities Completed
 - [ ] Mobile layout testing (resize browser)
@@ -236,15 +225,6 @@
 ---
 
 ## 📊 SUMMARY ANALYSIS
-
-### Time Breakdown
-- **Setup & Login**: ___ minutes (Target: 10 min)
-- **Scenario 1 - Authentication**: ___ minutes (Target: 10 min)
-- **Scenario 2 - Task Management**: ___ minutes (Target: 10 min)
-- **Scenario 3 - Search & Filter**: ___ minutes (Target: 10 min)
-- **Scenario 4 - Bulk Operations**: ___ minutes (Target: 10 min)
-- **Scenario 5 - Mobile & Edge Cases**: ___ minutes (Target: 10 min)
-- **Documentation**: ___ minutes (Target: 15 min)
 
 ### Bug Count Summary
 - **Critical**: ___ bugs
