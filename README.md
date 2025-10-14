@@ -20,6 +20,14 @@ This assessment uses a **structured approach** with specific scenarios to ensure
 - Execute guided test scenarios effectively
 - Find critical issues within time constraints
 
+## 📚 Before You Begin
+
+**📖 Essential Reading**:
+- **[Assessment Instructions](documentation/assessment-instructions.md)** - Complete guide to the evaluation process
+- **[Application Overview](documentation/application-overview.md)** - Detailed context about the app you're testing
+
+These documents provide crucial context about what you're testing and how to approach the assessment professionally.
+
 ## Application Features
 
 The Task Management App includes:
@@ -68,6 +76,8 @@ Use these credentials to login (registration testing not required):
 - **Password**: demo123
 
 ## Assessment Instructions
+
+**📋 Detailed Instructions**: See [Assessment Instructions](documentation/assessment-instructions.md) for comprehensive guidance and context.
 
 ### ⏱️ Time Management (75 minutes total)
 
