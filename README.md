@@ -130,12 +130,24 @@ The provided template is a **suggested guide** to help you structure your findin
 - Pay attention to edge cases and boundary conditions
 - Document both positive and negative test scenarios
 
-## Submission
+## Submission & Contact Information
 
-1. Complete all templates in the `templates/` folder
-2. Place your completed deliverables in the `submission/` folder
-3. Create a ZIP file of the entire project
-4. Email the ZIP file to the designated contact
+### 📧 **Deliverable Submission**
+Submit your completed assessment to **both contacts**:
+- **terrence@aureliusts.com**
+- **anika@aureliusts.com**
+
+### 📝 **What to Submit**
+1. Your completed assessment report (any format you prefer)
+2. Any supporting documentation or screenshots
+3. Optional: Create a ZIP file of the entire project if you made code changes
+
+### ❓ **Questions & Support**
+For any questions during the assessment, contact:
+- **terrence@aureliusts.com**
+- **anika@aureliusts.com**
+
+**Subject Line Format**: `QA Assessment - [Your Name] - [Submission/Question]`
 
 ## Technical Stack
 
